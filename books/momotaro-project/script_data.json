@@ -1,0 +1,236 @@
+[
+  {
+    "id": "L1_P01",
+    "lines": [
+      { "role": "narrator", "zh": "很久很久以前，在一個安靜的小村莊裡，住著善良的老爺爺和老奶奶。", "en": "Once upon a time, in a quiet little village, lived a kind grandpa and grandma." }
+    ]
+  },
+  {
+    "id": "L1_P02",
+    "lines": [
+      { "role": "narrator", "zh": "有一天，老奶奶在河邊洗衣服時，看見一顆好大的桃子順著河水漂過來！", "en": "One day, while washing clothes by the river, Grandma saw a giant peach floating down the water!" },
+      { "role": "grandma", "zh": "哇！好大的桃子呀！", "en": "Wow! A giant peach!" }
+    ]
+  },
+  {
+    "id": "L1_P03",
+    "lines": [
+      { "role": "narrator", "zh": "他們把大桃子帶回家切開，哇！裡面竟然跳出一個可愛的小男嬰，他們幫他取名叫桃太郎。", "en": "They brought the giant peach home and cut it open. Wow! A cute baby boy jumped out! They named him Momotaro." },
+      { "role": "momotaro", "zh": "大家好！", "en": "Hello, everyone!" }
+    ]
+  },
+  {
+    "id": "L1_P04",
+    "lines": [
+      { "role": "narrator", "zh": "桃太郎一天天長大，他每天幫忙砍柴、挑水，變得又勇敢又強壯。", "en": "Momotaro grew up day by day. He helped chop wood and carry water, becoming brave and strong." },
+      { "role": "momotaro", "zh": "我來幫忙！", "en": "Let me help!" }
+    ]
+  },
+  {
+    "id": "L1_P05",
+    "lines": [
+      { "role": "narrator", "zh": "有一天，村莊裡傳來壞消息，鬼島上的惡鬼搶走了大家的食物和玩具，村民們好難過。", "en": "One day, bad news came to the village. Ogres from Oni Island took everyone's food and toys. The villagers felt very sad." },
+      { "role": "villager", "zh": "嗚嗚，我的玩具不見了！", "en": "Oh no! My toys are gone!" }
+    ]
+  },
+  {
+    "id": "L1_P06",
+    "lines": [
+      { "role": "narrator", "zh": "桃太郎決定出發前往鬼島，把大家的東西拿回來。", "en": "Momotaro decided to set off for Oni Island to bring everything back." },
+      { "role": "momotaro", "zh": "我想保護大家！", "en": "I want to protect everyone!" },
+      { "role": "grandpa", "zh": "你真勇敢，小心喔！", "en": "Be brave and be careful!" }
+    ]
+  },
+  {
+    "id": "L1_P07",
+    "lines": [
+      { "role": "narrator", "zh": "出發前，老奶奶為桃太郎準備了香噴噴的糯米糰子，給他滿滿的愛與力量。", "en": "Before leaving, Grandma made delicious kibi-dango dumplings for Momotaro, giving him love and strength." },
+      { "role": "grandma", "zh": "帶上糰子，加油！", "en": "Take these dumplings!" },
+      { "role": "momotaro", "zh": "謝謝奶奶！出發囉！", "en": "Thank you! Let's go!" }
+    ]
+  },
+  {
+    "id": "L1_P08",
+    "lines": [
+      { "role": "narrator", "zh": "第一課總結：當我們看見別人需要幫助時，鼓起勇氣伸出援手，就是最棒的善良。", "en": "Lesson 1 Summary: When we see others in need, having the courage to help is the greatest kindness." }
+    ]
+  },
+
+  {
+    "id": "L2_P01",
+    "lines": [
+      { "role": "narrator", "zh": "桃太郎背著行囊走進陽光普照的竹林，準備展開他的第一場大冒險。", "en": "Carrying his bag, Momotaro walked into the sunny bamboo forest, ready to begin his first big adventure." },
+      { "role": "momotaro", "zh": "出發去冒險囉！", "en": "Time for an adventure!" }
+    ]
+  },
+  {
+    "id": "L2_P02",
+    "lines": [
+      { "role": "narrator", "zh": "一隻小白狗跑了出來。桃太郎笑著分享一顆糯米糰子，小白狗開心地成了第一個夥伴！", "en": "A little white dog ran out. Momotaro smiled and shared a dumpling. Happily, the dog became his first friend!" },
+      { "role": "dog", "zh": "汪汪！好香喔！", "en": "Woof! Yummy!" },
+      { "role": "momotaro", "zh": "請你吃糰子，一起走吧！", "en": "Have a dumpling. Come with me!" }
+    ]
+  },
+  {
+    "id": "L2_P03",
+    "lines": [
+      { "role": "narrator", "zh": "樹上跳下一隻小猴子。吃了香甜的糰子後，小猴子也決定一起去幫忙。", "en": "A little monkey jumped down from a tree. After eating a sweet dumpling, the monkey decided to join and help too." },
+      { "role": "monkey", "zh": "吱吱！我也想吃！", "en": "Ooh-ooh! Me too!" },
+      { "role": "momotaro", "zh": "歡迎加入我們！", "en": "Welcome to our team!" }
+    ]
+  },
+  {
+    "id": "L2_P04",
+    "lines": [
+      { "role": "narrator", "zh": "一隻美麗的綠雉雞從天空飛下來。分享了最後一顆糰子，大家成了最棒的團隊！", "en": "A beautiful green pheasant flew down from the sky. Sharing the last dumpling, they became the best team!" },
+      { "role": "pheasant", "zh": "啾啾！我也來幫忙！", "en": "Chirp! I can help!" },
+      { "role": "momotaro", "zh": "我們是最棒的夥伴！", "en": "We are the best team!" }
+    ]
+  },
+  {
+    "id": "L2_P05",
+    "lines": [
+      { "role": "narrator", "zh": "走到一條寬寬的小河前，大夥兒停下腳步，思考該怎麼一起安全過河。", "en": "Reaching a wide river, the friends stopped to think about how they could cross safely together." },
+      { "role": "monkey", "zh": "吱吱！河好寬，怎麼辦？", "en": "Ooh-ooh! The river is too wide!" },
+      { "role": "momotaro", "zh": "別擔心，一起想辦法！", "en": "Let's think together!" }
+    ]
+  },
+  {
+    "id": "L2_P06",
+    "lines": [
+      { "role": "narrator", "zh": "綠雉雞在空中偵察，小猴子找來樹藤，小白狗幫忙拉繩子，大家分工合作搭好了木橋！", "en": "The pheasant scouted from above, the monkey found vines, and the dog pulled the ropes. Working together, they built a wooden bridge!" },
+      { "role": "pheasant", "zh": "我在天上看路！", "en": "I look from above!" },
+      { "role": "monkey", "zh": "我找到樹藤了！", "en": "I found the vines!" },
+      { "role": "dog", "zh": "汪！我來拉繩子！", "en": "Woof! I pull the rope!" }
+    ]
+  },
+  {
+    "id": "L2_P07",
+    "lines": [
+      { "role": "narrator", "zh": "四個好朋友在夕陽下開心地擊掌，因為互相合作，再難的關卡都能順利通過。", "en": "The four good friends gave a happy high-five at sunset. By cooperating, they could overcome any challenge." },
+      { "role": "momotaro", "zh": "耶！合作真棒！", "en": "Yay! Teamwork is great!" }
+    ]
+  },
+  {
+    "id": "L2_P08",
+    "lines": [
+      { "role": "narrator", "zh": "第二課總結：懂得分享與團隊合作，能讓每個人的優點發光，讓冒險變得更有趣。", "en": "Lesson 2 Summary: Sharing and teamwork let everyone's strengths shine and make every adventure more fun." }
+    ]
+  },
+
+  {
+    "id": "L3_P01",
+    "lines": [
+      { "role": "narrator", "zh": "終於來到海邊了！桃太郎和夥伴們坐上堅固的小木船，朝著遠方的鬼島出發。", "en": "They finally reached the sea! Momotaro and his friends boarded a sturdy wooden boat and sailed toward distant Oni Island." },
+      { "role": "momotaro", "zh": "鬼島，我們來了！", "en": "Oni Island, here we come!" }
+    ]
+  },
+  {
+    "id": "L3_P02",
+    "lines": [
+      { "role": "narrator", "zh": "剛開始海風輕輕吹，大家看著海鷗飛翔，心裡充滿了期待。", "en": "At first, the sea breeze blew gently. Watching the seagulls fly, everyone felt full of excitement." },
+      { "role": "dog", "zh": "汪！海風好舒服喔！", "en": "Woof! Nice sea breeze!" }
+    ]
+  },
+  {
+    "id": "L3_P03",
+    "lines": [
+      { "role": "narrator", "zh": "突然間，烏雲密布，狂風掀起巨大的海浪，小船搖搖晃晃，大家都好緊張！", "en": "Suddenly, dark clouds gathered and strong winds raised huge waves. The boat rocked wildly, and everyone felt very scared!" },
+      { "role": "monkey", "zh": "救命啊！我好害怕！", "en": "Help! I'm scared!" }
+    ]
+  },
+  {
+    "id": "L3_P04",
+    "lines": [
+      { "role": "narrator", "zh": "桃太郎閉上眼睛，帶著夥伴們一起練習深呼吸，慢慢讓害怕的心冷靜下來。", "en": "Momotaro closed his eyes and practiced deep breathing with his friends, calming their worried hearts." },
+      { "role": "momotaro", "zh": "別慌，深呼吸！吸氣……吐氣……", "en": "Breathe in... breathe out..." },
+      { "role": "dog", "zh": "呼……我冷靜下來了。", "en": "Phew... I feel calm now." }
+    ]
+  },
+  {
+    "id": "L3_P05",
+    "lines": [
+      { "role": "narrator", "zh": "風浪稍微變小了，但前方出現兩條航道，該往哪一邊划才安全呢？", "en": "The storm calmed a bit, but two paths appeared ahead. Which way should they row to stay safe?" },
+      { "role": "momotaro", "zh": "哪一邊才安全呢？", "en": "Which way is safe?" },
+      { "role": "pheasant", "zh": "啾！走左邊，跟我飛！", "en": "Chirp! Go left! Follow me!" }
+    ]
+  },
+  {
+    "id": "L3_P06",
+    "lines": [
+      { "role": "narrator", "zh": "他們沒有慌張亂划，而是互相討論，決定跟著綠雉雞領航的方向穩穩前進。", "en": "Instead of panicking, they talked together and decided to follow the pheasant's lead steadily forward." },
+      { "role": "momotaro", "zh": "一、二！用力划！", "en": "One, two! Row together!" }
+    ]
+  },
+  {
+    "id": "L3_P07",
+    "lines": [
+      { "role": "narrator", "zh": "穿過迷霧後，陽光灑在海面上，鬼島的大門終於出現在眼前了！", "en": "Passing through the mist, sunlight shone on the sea, and the gates of Oni Island finally appeared!" },
+      { "role": "momotaro", "zh": "太好了！我們到了！", "en": "Hooray! We are here!" }
+    ]
+  },
+  {
+    "id": "L3_P08",
+    "lines": [
+      { "role": "narrator", "zh": "第三課總結：遇到緊張或害怕的事情時，先深呼吸冷靜下來，就能做出更好的決定。", "en": "Lesson 3 Summary: When you feel nervous or scared, take a deep breath to calm down first, and you will make better choices." }
+    ]
+  },
+
+  {
+    "id": "L4_P01",
+    "lines": [
+      { "role": "narrator", "zh": "桃太郎鼓起勇氣，輕輕推開鬼島高大的黑木大門，夥伴們好奇地探頭往裡面看。", "en": "Gathering his courage, Momotaro gently pushed open the tall black wooden gates of Oni Island while his friends peeked inside." },
+      { "role": "momotaro", "zh": "有人在嗎？進去看看。", "en": "Hello? Let's look inside." }
+    ]
+  },
+  {
+    "id": "L4_P02",
+    "lines": [
+      { "role": "narrator", "zh": "大廳裡堆滿了村民的玩具和點心，兩隻高大的紅鬼和藍鬼正雙手抱胸，看起來氣呼呼的！", "en": "The hall was full of villagers' toys and snacks. Two giant red and blue ogres crossed their arms, looking very grumpy!" },
+      { "role": "oni_red", "zh": "哼！不准進來！", "en": "Hmph! Stay out!" },
+      { "role": "oni_blue", "zh": "快走開！我們很兇喔！", "en": "Go away! We are scary!" }
+    ]
+  },
+  {
+    "id": "L4_P03",
+    "lines": [
+      { "role": "narrator", "zh": "就在這時，紅鬼和藍鬼的肚子咕嚕嚕叫了起來，原來他們是因為太孤單、又餓又沒朋友才生氣的。", "en": "Just then, their tummies rumbled loudly! They were only angry because they were hungry, lonely, and had no friends." },
+      { "role": "oni_red", "zh": "嗚嗚……我們好餓，又沒有朋友……", "en": "Sob... We are hungry and lonely..." }
+    ]
+  },
+  {
+    "id": "L4_P04",
+    "lines": [
+      { "role": "narrator", "zh": "桃太郎沒有生氣，反而溫柔地走上前，拿出香甜的糯米糰子分享給紅鬼和藍鬼。", "en": "Instead of getting mad, Momotaro walked up kindly and shared sweet kibi-dango dumplings with the red and blue ogres." },
+      { "role": "momotaro", "zh": "別難過，請你們吃糰子！", "en": "Don't be sad. Have some dumplings!" },
+      { "role": "oni_blue", "zh": "謝謝你，你好溫柔……", "en": "Thank you! You are so kind..." }
+    ]
+  },
+  {
+    "id": "L4_P05",
+    "lines": [
+      { "role": "narrator", "zh": "看著歸還清單，桃太郎思考著：是拿回東西就離開，還是留下來幫他們一起改過呢？", "en": "Looking at the checklist, Momotaro thought: should they just take the things and leave, or stay and help them make things right?" },
+      { "role": "momotaro", "zh": "是拿了就走，還是留下來幫忙？", "en": "Should I just leave, or stay and help?" }
+    ]
+  },
+  {
+    "id": "L4_P06",
+    "lines": [
+      { "role": "narrator", "zh": "如果冷漠離開，大家還是會難過；選擇原諒與合作，紅鬼和藍鬼開心地把玩具都整理好還給大家！", "en": "Leaving coldly keeps everyone sad. Choosing forgiveness and teamwork, the ogres happily packed up all the toys to return!" },
+      { "role": "oni_red", "zh": "擊掌！一起把玩具還回去！", "en": "High five! Let's return the toys!" }
+    ]
+  },
+  {
+    "id": "L4_P07",
+    "lines": [
+      { "role": "narrator", "zh": "櫻花樹下舉辦了盛大的和平派對，村民、動物和紅鬼藍鬼圍坐在一起，成了永遠的好朋友。", "en": "Under the cherry blossoms, a grand peace party began! Villagers, animals, and the ogres sat together as forever friends." },
+      { "role": "momotaro", "zh": "乾杯！永遠是好朋友！", "en": "Cheers! Friends forever!" }
+    ]
+  },
+  {
+    "id": "L4_P08",
+    "lines": [
+      { "role": "narrator", "zh": "第四課總結：試著同理別人的感受，用善良與原諒化解衝突，世界會更溫暖。", "en": "Lesson 4 Summary: Try to understand how others feel. Solving problems with kindness and forgiveness makes the world warmer." }
+    ]
+  }
+]

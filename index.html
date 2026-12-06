@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>雙語互動繪本館</title>
+<link rel="icon" href="data:,">
 <link rel="stylesheet" href="css/reader.css">
 <style>
   .home-screen {
@@ -56,10 +57,10 @@
   }
   .story-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(260px, 380px));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 24px;
     width: 100%;
-    max-width: 820px;
+    max-width: 1140px;
     justify-content: center;
   }
   .story-card {
@@ -178,7 +179,7 @@
 </head>
 <body>
 
-<!-- 主頁：雙故事選擇畫面 -->
+<!-- 主頁：故事選擇畫面 -->
 <section class="home-screen" id="homeScreen" aria-label="故事選擇主頁">
   <div class="home-header">
     <span class="home-pill">📚 雙語互動有聲繪本館</span>

@@ -1,4 +1,4 @@
-// ================= 雙故事書單設定（對應 books/<bookId>/ 資料夾） =================
+// ================= 三故事書單設定（對應 books/<bookId>/ 資料夾） =================
 const BOOK_CATALOG = [
   {
     id: 'alice',
@@ -19,6 +19,16 @@ const BOOK_CATALOG = [
     coverVideo: 'books/momotaro/images/cover.mp4',
     cover: 'books/momotaro/images/cover.webp',
     fallbackEmoji: '🍑'
+  },
+  {
+    id: 'little-mermaid',
+    badge: '故事三・海洋環保',
+    title: '小美人魚守護海洋',
+    enTitle: 'The Little Mermaid: Patience & Ocean Care',
+    summary: '跟著小美人魚莉莉撿起海洋垃圾、耐心種下珊瑚，一起守護美麗的藍色大海！',
+    coverVideo: 'books/little-mermaid/images/cover.mp4',
+    cover: 'books/little-mermaid/images/cover.webp',
+    fallbackEmoji: '🧜‍♀️'
   }
 ];
 
