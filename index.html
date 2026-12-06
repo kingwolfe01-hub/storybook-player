@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>雙語互動繪本館</title>
+<link rel="stylesheet" href="css/reader.css">
+<style>
+  .home-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 20px;
+    background: linear-gradient(160deg, #fef9ef 0%, #f3ead8 52%, #e8dcc5 100%);
+    overflow-y: auto;
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+  }
+  .home-screen.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  .home-header {
+    text-align: center;
+    margin-bottom: 28px;
+    max-width: 680px;
+  }
+  .home-pill {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: #fff7e6;
+    border: 1px solid #e6c98f;
+    color: #9a5b13;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin-bottom: 10px;
+  }
+  .home-title {
+    margin: 0 0 8px;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 800;
+    color: #2c241b;
+    line-height: 1.25;
+  }
+  .home-desc {
+    margin: 0;
+    font-size: clamp(14px, 2vw, 16px);
+    color: #5f5344;
+  }
+  .story-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(260px, 380px));
+    gap: 24px;
+    width: 100%;
+    max-width: 820px;
+    justify-content: center;
+  }
+  .story-card {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 2px solid #e7dcc8;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 12px 28px rgba(62, 43, 18, 0.10);
+    cursor: pointer;
+    text-align: left;
+    padding: 0;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+  .story-card:hover,
+  .story-card:focus-visible {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 36px rgba(62, 43, 18, 0.16);
+    border-color: #d97706;
+    outline: none;
+  }
+  .story-thumb {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background: linear-gradient(135deg, #fde68a, #fca5a5);
+    overflow: hidden;
+  }
+  .story-thumb video,
+  .story-thumb img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+  }
+  .story-card:hover .story-thumb video,
+  .story-card:hover .story-thumb img {
+    transform: scale(1.04);
+  }
+  .story-thumb-fallback {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 56px;
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  }
+  .story-level {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(28, 25, 23, 0.78);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    backdrop-filter: blur(4px);
+  }
+  .story-body {
+    padding: 18px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .story-name {
+    margin: 0 0 4px;
+    font-size: 20px;
+    font-weight: 800;
+    color: #1f2937;
+  }
+  .story-en {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #b45309;
+  }
+  .story-summary {
+    margin: 0 0 16px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #4b5563;
+    flex: 1;
+  }
+  .story-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    padding: 11px 16px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  @media (max-width: 680px) {
+    .home-screen {
+      justify-content: flex-start;
+      padding-top: 32px;
+    }
+    .story-grid {
+      grid-template-columns: 1fr;
+      max-width: 420px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- 主頁：雙故事選擇畫面 -->
+<section class="home-screen" id="homeScreen" aria-label="故事選擇主頁">
+  <div class="home-header">
+    <span class="home-pill">📚 雙語互動有聲繪本館</span>
+    <h1 class="home-title">選擇今天想聽的故事</h1>
+    <p class="home-desc">點選下方任一本繪本，即可進入雙語朗讀與互動冒險</p>
+  </div>
+  <div class="story-grid" id="storyGrid"></div>
+</section>
+
+<div class="topbar">
+  <div class="lesson-tabs" id="lessonTabs"></div>
+  <div class="top-actions">
+    <button class="mini-btn" id="homeBtn" onclick="goHome()">🏠 主頁</button>
+    <button class="mini-btn bgm-on" id="bgmToggleBtn" onclick="toggleBgm()">🎵 音樂：開</button>
+    <button class="mini-btn on" id="toggleCnBtn" onclick="toggleCnBox()">📖 中文：開</button>
+    <button class="mini-btn en-on" id="toggleEnBtn" onclick="toggleEnBox()">💬 英文：開</button>
+  </div>
+</div>
+
+<div class="stage is-cover-stage" id="stage">
+  <div class="canvas-wrap" id="canvasWrap">
+    <div class="img-wrap">
+      <img id="pageImg" src="" alt="繪本插圖">
+      <video id="coverVideo" autoplay loop muted playsinline preload="auto" style="display:none;"></video>
+    </div>
+
+    <!-- 封面專屬文字疊層 -->
+    <div class="cover-overlay show" id="coverOverlay">
+      <span class="cover-badge" id="coverBadge"></span>
+      <h1 class="cover-title" id="coverTitle"></h1>
+      <div class="cover-subtitle" id="coverSubtitle"></div>
+      <div class="cover-en" id="coverEn"></div>
+      <button class="cover-start-btn" id="coverStartBtn" onclick="nextPage()">✨ 翻開繪本・開始冒險 ▶</button>
+    </div>
+
+    <!-- 閱讀卡片區（桌面/iPad橫式浮動於圖上；手機/iPad直式自動排在插圖下方） -->
+    <div class="cards-layer" id="cardsLayer">
+      <!-- 獨立卡片 A：中文故事解說框 -->
+      <div class="cn-box cn-pos-top-left hidden" id="cnBox">
+        <div class="drag-hint">
+          <span class="lesson-tag" id="pageTag"></span>
+          <span class="drag-tip">✥ 可拖曳</span>
+        </div>
+        <p class="story-cn" id="storyCn"></p>
+      </div>
+
+      <!-- 獨立卡片 B：純英文對話框 -->
+      <div class="en-box en-pos-bottom-right hidden" id="enBox">
+        <div class="en-header">
+          <span class="en-badge" id="roleBadge">English Dialogue</span>
+          <div style="display:flex;gap:6px;">
+            <button class="en-speak-mini" style="background:#475569;" id="enZoomBtn" onclick="event.stopPropagation(); toggleEnZoom()">🔍 1.5x</button>
+            <button class="en-speak-mini" onclick="event.stopPropagation(); playAudio('en')">🔊 朗讀</button>
+          </div>
+        </div>
+        <div class="dialogue-en-pure" id="dialogueEn"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="controls">
+  <button class="ctrl btn-nav" id="prevBtn" onclick="prevPage()">◀ <span class="nav-txt">上一頁</span></button>
+  <button class="ctrl btn-cn" id="cnBtn" onclick="playAudio('cn')">🔊 聽中文</button>
+  <button class="ctrl btn-en" id="enBtn" onclick="playAudio('en')">🗣️ 聽英文</button>
+  <button class="ctrl btn-open" id="openBookBtn" onclick="nextPage()" style="display:none;">📖 進入第一課冒險</button>
+  <span id="pageIndicator"></span>
+  <button class="ctrl btn-nav" id="nextBtn" onclick="nextPage()"><span class="nav-txt">下一頁</span> ▶</button>
+</div>
+
+<audio id="voicePlayer"></audio>
+<audio id="bgmPlayer" loop></audio>
+
+<script src="js/reader-engine.js"></script>
+</body>
+</html>

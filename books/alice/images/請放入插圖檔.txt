@@ -1,0 +1,1 @@
+請將原本的 cover.png、cover.mp4 以及 L1_P01.png ~ L4_P08.png 放入此資料夾。
